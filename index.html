@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fale Life Strategy OS</title>
+  <meta name="description" content="Life Strategy OS milik Fale — dashboard modern untuk arah hidup, money engine, skill leverage, execution system, dan weekly review." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:title" content="Fale Life Strategy OS" />
+  <meta property="og:description" content="Dashboard modern untuk membangun arah hidup, mesin uang, skill leverage, dan sistem eksekusi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://falenix-hub.github.io/evaa-workspace/life-strategy-os-dashboard/assets/cover.svg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">⚡</div>
+        <div>
+          <h1>Life Strategy OS</h1>
+          <p>Offline-first dashboard untuk Fale</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-link active" data-section="overview">Overview</button>
+        <button class="nav-link" data-section="identity">Identity Core</button>
+        <button class="nav-link" data-section="vision">Vision</button>
+        <button class="nav-link" data-section="money">Money Engine</button>
+        <button class="nav-link" data-section="skills">Skill Leverage</button>
+        <button class="nav-link" data-section="execution">Execution</button>
+        <button class="nav-link" data-section="review">Weekly Review</button>
+        <button class="nav-link" data-section="integrations">Integrations</button>
+      </nav>
+
+      <div class="sidebar-card">
+        <span class="eyebrow">Current mode</span>
+        <strong id="sidebar-mode">Build quietly. Scale deliberately.</strong>
+        <p id="sidebar-note">Mulai dari sistem yang jelas, lalu bungkus dengan tool, automasi, dan ritme review yang sehat.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Fale Personal Operating Dashboard</span>
+          <h1>A private operating system for a more directed, valuable, and intentional life.</h1>
+          <p>
+            Life Strategy OS merangkum arah hidup, fokus 90 hari, money engine, skill leverage,
+            sistem eksekusi, dan ritual review mingguan ke dalam satu dashboard yang bersih,
+            tenang, dan siap berkembang dari offline ke online.
+          </p>
+          <div class="hero-tags">
+            <span class="tag">Offline-first</span>
+            <span class="tag">Editable UI</span>
+            <span class="tag">Local save</span>
+            <span class="tag">Pages-ready</span>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-box">
+            <span class="eyebrow">Mode</span>
+            <strong>Strategic Build</strong>
+            <p>Prioritaskan sistem yang benar-benar menaikkan hidup, bukan aktivitas yang hanya terlihat sibuk.</p>
+          </div>
+          <div class="hero-stat-box">
+            <span class="eyebrow">Output</span>
+            <strong>Life Strategy OS</strong>
+            <p>Mini web app untuk menyatukan kejelasan arah, kualitas eksekusi, dan ritme pertumbuhan jangka panjang.</p>
+          </div>
+        </div>
+      </section>
+
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Personal Operating Dashboard</p>
+          <h2 id="page-title">Overview</h2>
+          <p class="topbar-meta" id="data-meta">Loading data...</p>
+        </div>
+        <div class="topbar-actions wrap">
+          <button id="toggle-edit" class="ghost-btn">Edit mode: OFF</button>
+          <button id="save-local" class="ghost-btn">Simpan lokal</button>
+          <button id="reset-default" class="ghost-btn danger-btn">Reset default</button>
+          <button id="export-json" class="ghost-btn">Export JSON</button>
+          <label class="ghost-btn file-label" for="import-json">Import JSON</label>
+          <input id="import-json" type="file" accept="application/json" hidden />
+        </div>
+      </header>
+
+      <section id="overview" class="section active"></section>
+      <section id="identity" class="section"></section>
+      <section id="vision" class="section"></section>
+      <section id="money" class="section"></section>
+      <section id="skills" class="section"></section>
+      <section id="execution" class="section"></section>
+      <section id="review" class="section"></section>
+      <section id="integrations" class="section"></section>
+    </main>
+  </div>
+
+  <script src="./assets/default-data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
